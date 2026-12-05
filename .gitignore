@@ -1,0 +1,10 @@
+*.exe
+*.dll
+*.o
+*.log
+*.dump
+*.screen
+env.txt
+probe_result.txt
+tty.txt
+codebuddy-tui.cmd
